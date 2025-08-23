@@ -16,8 +16,6 @@ const Navbar: React.FC<NavbarProps> = ({ rightSlot }) => {
         <div className="hidden md:flex items-center gap-6 text-sm font-medium">
           <NavLink to="/" className={({isActive}) => `hover:text-sky-600 ${isActive ? 'text-sky-600' : 'text-slate-600'}`}>Home</NavLink>
           <NavLink to="/planner" className={({isActive}) => `hover:text-sky-600 ${isActive ? 'text-sky-600' : 'text-slate-600'}`}>Planner</NavLink>
-          <NavLink to="/saved" className={({isActive}) => `hover:text-sky-600 ${isActive ? 'text-sky-600' : 'text-slate-600'}`}>Saved Trips</NavLink>
-          <NavLink to="/profile" className={({isActive}) => `hover:text-sky-600 ${isActive ? 'text-sky-600' : 'text-slate-600'}`}>Profile</NavLink>
         </div>
         <div className="flex items-center gap-3">
           {rightSlot}

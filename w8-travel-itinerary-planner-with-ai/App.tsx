@@ -2,8 +2,6 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { BrowserRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import Planner from './pages/Planner';
-import SavedTrips from './pages/SavedTrips';
-import Profile from './pages/Profile';
 import ThemeToggle from './components/ThemeToggle';
 import Navbar from './components/Navbar';
 
@@ -34,8 +32,6 @@ const AppShell: React.FC = () => {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/planner" element={<Planner />} />
-          <Route path="/saved" element={<SavedTrips />} />
-          <Route path="/profile" element={<Profile />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
